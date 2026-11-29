@@ -94,7 +94,8 @@ demo/prefs.js       Hell/Dunkel und Sprache, im <head> jeder Seite
 demo/i18n.js        englische Texte (EN) und Texte der Skripte (MSG, beide Sprachen)
 demo/app.js         Buy-Link (ergänzt redirect_url), Store-Knopf, Zählwerk-Uhr, Szenenauswahl
 demo/erfolg.js      Parameter lesen, anzeigen, kopieren
-demo/style.css
+demo/style.css      alle Seiten laden sie mit `?v=JJJJMMTT`; bei jeder CSS-Änderung hochzählen (sonst zeigt der Browser-Cache
+                    neues HTML mit altem CSS)
 demo/assets/        img/ (watch_*, faces/, scenes/, og_codebear_1200x630.jpg), fonts/
 tools/web_assets/   Uhrenbilder aus ../Weinachten_GasDefizit/design/promo_captures
 tools/og.html       Vorlage des Vorschaubilds
