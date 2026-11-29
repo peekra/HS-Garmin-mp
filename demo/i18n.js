@@ -41,7 +41,6 @@
     "index.desc": "Christmas Garmin watch face with a roller counter time, VO2max in an Advent wreath and 25 flying scenes. Demo shop in test mode.",
     "hero.eyebrow": "Garmin watch face · Unlock",
     "hero.tagline": "Christmas on the meter.",
-    "hero.lead": "The time runs on a roller counter with a snow cap, the seconds sit in red boxes. Above it a needle in an Advent wreath shows your VO2max, and every morning a new Christmas picture flies across the dial.",
     "hero.chipsLabel": "In short",
     "hero.chips": "<li>25 Christmas scenes</li><li>5 data fields</li><li>40 round AMOLED watches</li>",
     "hero.watchAlt": "The watch face on a round watch with a black band: Advent wreath with VO2 needle, counter 10:08 with red seconds 36, four data fields, flying Santa, date 24-12-2026.",
