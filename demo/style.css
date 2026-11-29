@@ -62,8 +62,8 @@
   --accent-ink: #ff4d0a;
   --on-accent: #101113;
 
-  /* falling snow: white on dark, gray on light */
-  --snow: rgba(255, 255, 255, 0.6);
+  /* falling snow: white on dark, gray-blue on light (User, 29.11.2026) */
+  --snow: rgba(255, 255, 255, 0.9);
 
   /* scene band: no panel on the dark page, a dark panel on the light page */
   --band-panel-bg: transparent;
@@ -104,7 +104,7 @@
     --sun-show: none;
     --moon-show: block;
     --accent-ink: #b83700;
-    --snow: rgba(84, 86, 94, 0.42);
+    --snow: rgba(72, 96, 132, 0.6);
     --band-panel-bg: #141518;
     --band-panel-pad: 10px 14px;
   }
@@ -132,7 +132,7 @@
   --sun-show: none;
   --moon-show: block;
   --accent-ink: #b83700;
-  --snow: rgba(84, 86, 94, 0.42);
+  --snow: rgba(72, 96, 132, 0.6);
   --band-panel-bg: #141518;
   --band-panel-pad: 10px 14px;
 }
@@ -189,7 +189,7 @@ body::after {
 body > * { position: relative; z-index: 1; }
 
 /* Slowly falling snow behind the content, as in the first design ("winter night"): two layers of flakes that
-   move down by exactly one tile, so the loop has no jump. Gray on the light page. */
+   move down by exactly one tile, so the loop has no jump. Gray-blue on the light page. */
 body > .sky {
   position: fixed;
   inset: 0;
@@ -204,23 +204,29 @@ body > .sky {
   left: 0;
   right: 0;
   bottom: 0;
+  /* flakes with an opaque core and a soft edge, 2-3.5 px radius */
   background-image:
-    radial-gradient(2px 2px at 10% 20%, var(--snow), transparent 70%),
-    radial-gradient(1.5px 1.5px at 40% 60%, var(--snow), transparent 70%),
-    radial-gradient(2.5px 2.5px at 70% 35%, var(--snow), transparent 70%),
-    radial-gradient(1.5px 1.5px at 85% 80%, var(--snow), transparent 70%);
+    radial-gradient(circle 3px at 8% 12%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 2px at 22% 58%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 3.5px at 37% 28%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 2.5px at 49% 84%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 3px at 63% 46%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 2px at 74% 8%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 3.5px at 86% 66%, var(--snow) 45%, transparent 100%),
+    radial-gradient(circle 2.5px at 94% 32%, var(--snow) 45%, transparent 100%);
   will-change: transform;
 }
+/* falling speed close to the first design (User, 29.11.2026): near ~19 px/s, far ~13 px/s */
 .sky::before {
   top: -300px;
   background-size: 300px 300px;
-  animation: snowfall-near 48s linear infinite;
+  animation: snowfall-near 16s linear infinite;
 }
 .sky::after {
   top: -520px;
   background-size: 520px 520px;
-  opacity: 0.7;
-  animation: snowfall-far 80s linear infinite;
+  opacity: 0.75;
+  animation: snowfall-far 40s linear infinite;
 }
 @keyframes snowfall-near { to { transform: translateY(300px); } }
 @keyframes snowfall-far { to { transform: translateY(520px); } }
@@ -782,8 +788,8 @@ h1 .x { color: var(--accent-ink); }
   left: 0; top: 50%;
   width: clamp(150px, 34%, 300px);
   transform: translate(-100%, -50%);
-  /* half the speed of the watch face (User, 27.11.2026): run 1.6 s, a new run every 4 s, both bands */
-  animation: fly 4s cubic-bezier(0.45, 0.05, 0.4, 1) infinite;
+  /* a quarter of the speed of the watch face (User, 29.11.2026): run 3.2 s, a new run every 8 s, both bands */
+  animation: fly 8s cubic-bezier(0.45, 0.05, 0.4, 1) infinite;
 }
 .flyer::before {
   content: "";
@@ -1137,17 +1143,6 @@ td, thead th:not(:first-child) { width: 4.6rem; text-align: center; }
   border: 1px solid var(--line);
 }
 .wfad__text { display: grid; gap: 8px; justify-items: start; min-width: 0; }
-.wfad__tag {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  padding: 2px 8px;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
-}
-.wfad__brand { margin-top: 4px; }
 .site-footer .wfad .brand__name { font-size: 24px; }
 .site-footer .wfad .brand__mark { height: 40px; }
 .wfad__title {

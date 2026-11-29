@@ -1,6 +1,6 @@
 # GasDefizit XMas – Demo-Shop
 
-Statische Demo-Webseite einer Studienarbeit (THA Augsburg, „Design und Implementierung e-Shop“). Sie verkauft die
+Statische Demo-Webseite einer Studienarbeit (THA Augsburg, Kurs: Elektronische Handelssysteme). Sie verkauft die
 Freischaltung der Garmin-Watch-Face **GasDefizit XMas**. Bezahlt wird über **Dodo Payments im Testmodus**.
 
 **Testmodus, kein echter Shop.** Es wird nur mit Testkarten bezahlt.
@@ -32,9 +32,12 @@ nur die Vorschau-Angaben (`og:image`, `og:url`) nennen die volle GitHub-Pages-Ad
 - Neue Texte: Deutsch ins HTML mit `data-i18n="schlüssel"` (bzw. `data-i18n-attr="alt:schlüssel"`), Englisch in
   `EN` in `demo/i18n.js`. Texte aus Skripten stehen in `MSG` (beide Sprachen).
 - Zählwerk, Santa-Band, Szenen-Band und Szenen-Kacheln bleiben in beiden Modi dunkel (`.dark-zone`).
-- Fallender Schnee (`.sky`): weiß auf Dunkel, grau auf Hell; bei „Weniger Bewegung“ steht er still.
+- Fallender Schnee (`.sky`): deutliche Flocken hinter dem Inhalt, weiß auf Dunkel, graublau auf Hell; bei „Weniger
+  Bewegung“ ist er aus.
+- Santa-Band und Szenen-Band: ein Lauf alle 8 s (`.flyer`, `fly 8s`).
+- Das Board unten auf jeder Seite zeigt Logo und Icons, ohne das Wort „Werbung“.
 - Die Store-Links der fünf Watch Faces (Karten und Board unten) stehen fest im HTML. Der Knopf „Auf Garmin Connect IQ“
-  neben „Buy now“ erscheint erst, wenn `STORE_URL` in `demo/config.js` gefüllt ist.
+  neben „Buy now“ führt zu `STORE_URL` in `demo/config.js` (GasDefizit XMas); leer = Knopf unsichtbar.
 
 ## Dodo Payments einrichten (Testmodus)
 

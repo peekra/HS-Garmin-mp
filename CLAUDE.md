@@ -1,6 +1,6 @@
 # CLAUDE.md – Demo-Shop „GasDefizit XMas“
 
-Statische Demo-Webseite für eine Studentenarbeit (THA Augsburg, „Design und Implementierung e-Shop“). Sie verkauft
+Statische Demo-Webseite für eine Studentenarbeit (THA Augsburg, Kurs: Elektronische Handelssysteme). Sie verkauft
 die Freischaltung der Watch-Face **GasDefizit XMas** (Projekt `../Weinachten_GasDefizit`). Bezahlt wird über
 **Dodo Payments im Testmodus**. Wenn etwas hier nicht geregelt ist: den User fragen, nichts erfinden.
 
@@ -50,15 +50,19 @@ Eigenes lokales Git (Branch `main`, kein Remote, kein Push). Veröffentlichen au
 - **Zweisprachig DE/EN** mit Knopf „EN“/„DE“. Start: Farbmodus wie System, Sprache nach Browser (`de…` = DE, sonst EN).
   Die Wahl wird erst nach einem Klick im `localStorage` gemerkt (`cb-theme`, `cb-lang`, Satz in `datenschutz.html`).
   Deutsch steht im HTML, Englisch in `demo/i18n.js`. Rechtstexte sind übersetzt, ohne neue Klauseln.
-- **Fallender Schnee** wie im ersten Design: weiß auf Dunkel, grau auf Hell, alle Seiten.
+- **Fallender Schnee** wie im ersten Design: weiß auf Dunkel, graublau auf Hell, alle Seiten. Seit 29.11.2026
+  deutlicher (mehr und größere Flocken, schneller), bleibt hinter dem Inhalt (User).
 - **Karten der CodeBear-Watch-Faces** (Abschnitt `#watchfaces` nach „Fragen“, Aufbau wie watchdial.mosooapp.com),
   Knopf „Auf Garmin Connect IQ“ statt „Buy now“. Texte nur aus `design/store/listing_*.md` der Projekte, Icons aus
-  `icon_500.png`. Dazu unten auf allen Seiten das **Board** wie im Dashboard („Werbung“, Logo, 5 Icons):
+  `icon_500.png`. Dazu unten auf allen Seiten das **Board** wie im Dashboard (Logo, 5 Icons; das Wort „Werbung“ ist seit 29.11.2026 entfernt, User):
   GasDefizit `88c07f1d-4e6c-4d9b-85cf-b0678328d7af`, NeonFlow `804b047e-5084-45c7-acfe-28d45326b870`,
   Cyber Future `83641038-9e69-4d64-aabd-38426fa6fb5d`, Neon Cyborg `a1bdb5ef-a4bf-4a43-ad7c-d0df45ee26b5`,
   Neon Frosh `c3f1d717-676f-451a-ad0b-84d52e72ad90` (je `https://apps.garmin.com/apps/<ID>`).
-- **XMas im Connect IQ Store:** Knopf „Auf Garmin Connect IQ“ neben beiden „Buy now“. Noch kein Store-Link: unsichtbar,
-  bis `STORE_URL` in `demo/config.js` gefüllt ist.
+- **XMas im Connect IQ Store:** Knopf „Auf Garmin Connect IQ“ neben beiden „Buy now“, Ziel `STORE_URL` in
+  `demo/config.js`: `https://apps.garmin.com/apps/29ca5494-37a0-4bd9-b72f-1c9c730edeab` (User, 29.11.2026).
+  Leer = Knopf unsichtbar. Am 29.11.2026 zeigte Garmin die Seite ohne Anmeldung noch nicht.
+- **Bänder:** Santa-Band und Szenen-Band laufen ein Viertel so schnell wie die Watch-Face: Lauf 3,2 s, alle 8 s
+  (User, 29.11.2026).
 - **Szenen anklickbar:** Klick auf eine der 25 Kacheln lässt das Bild im Band über den Kacheln laufen (nur das Band,
   User). Das Band bleibt beim Scrollen sichtbar.
 - **Neue Bilder:** Uhren im Gehäuse der Store-Icons mit schwarzem Armband, neues Vorschaubild

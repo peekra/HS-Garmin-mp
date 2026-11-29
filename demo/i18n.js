@@ -25,11 +25,10 @@
     "nav.home": "To the home page",
     "store.cta": "On Garmin Connect IQ",
     "consent": "I have read the <a href=\"datenschutz.html\">privacy notice</a>. I only use test data.",
-    "board.tag": "Advertisement",
     "board.title": "Watch faces in the Garmin Connect IQ Store",
     "board.intro": "Designed by CodeBear. Take a look at our watch faces for your Garmin watch.",
     "board.open": "Open {name} in the Garmin Connect IQ Store (new tab)",
-    "foot.study": "<strong>Test mode, not a real shop.</strong> Student project at the Technische Hochschule Augsburg (Augsburg Technical University of Applied Sciences), course “Design und Implementierung e-Shop” (design and implementation of an e-shop).",
+    "foot.study": "<strong>Test mode, not a real shop.</strong> Student project at the Technische Hochschule Augsburg (Augsburg Technical University of Applied Sciences), course: Elektronische Handelssysteme (electronic commerce systems).",
     "foot.legalLabel": "Legal",
     "foot.home": "Home",
     "foot.terms": "Terms of use and license",
@@ -100,7 +99,7 @@
     "faq.num": "05 · Good to know",
     "faq.title": "Questions",
     "faq.list":
-      "<details><summary>Is this a real shop?</summary><p>No. The page belongs to a student project at the Technische Hochschule Augsburg (course “Design und Implementierung e-Shop”). Dodo Payments runs in test mode, you pay with a test card and nothing is charged.</p></details>" +
+      "<details><summary>Is this a real shop?</summary><p>No. The page belongs to a student project at the Technische Hochschule Augsburg (course: Elektronische Handelssysteme, electronic commerce systems). Dodo Payments runs in test mode, you pay with a test card and nothing is charged.</p></details>" +
       "<details><summary>Which card do I pay with?</summary><p>Use the Dodo Payments test card: card number <code>4242 4242 4242 4242</code>, expiry date <code>06/32</code>, CVC <code>123</code>. Do not enter a real card. Test mode rejects real cards (“Your card was declined”). Source: <a href=\"https://docs.dodopayments.com/miscellaneous/testing-process\">Dodo documentation on testing</a>.</p></details>" +
       "<details><summary>Which details do I enter at checkout?</summary><p>Only made-up details. Do not enter a real name, a real e-mail address or a real postal address. This is a student project in test mode, not a real purchase. The page shows your license key after the payment. Copy it there.</p></details>" +
       "<details><summary>Which watches does the watch face run on?</summary><p>On 40 round Garmin AMOLED watches with Connect IQ 5.2 or newer, for example Forerunner 165, 265 and 965, Venu 3, vívoactive 5 and 6, fēnix 8 and epix Pro. Watches with a MIP display are not included.</p></details>" +
@@ -168,7 +167,7 @@
       "<h2>3. No cookies, no tracking</h2>" +
       "<p>The site sets no cookies and uses no analytics or advertising services. Fonts and images are on the same server; no content is loaded from other servers.</p>" +
       "<p><strong>Color mode and language:</strong> When you switch between light and dark or between German and English, the site stores this choice in your browser's storage (localStorage, entries “cb-theme” and “cb-lang”) so that it applies on all pages of the shop. Nothing is stored without a click on one of the switches. The choice is not sent anywhere. You delete it by deleting this site's data in your browser.</p>" +
-      "<p><strong>Links to the Connect IQ Store:</strong> The watch face cards and the “Advertisement” box at the bottom of every page link to CodeBear watch faces in the Garmin Connect IQ Store (apps.garmin.com). Loading this page sends nothing to Garmin. Only when you click such a link does your browser open Garmin's page; Garmin's privacy policy applies there.</p>" +
+      "<p><strong>Links to the Connect IQ Store:</strong> The watch face cards, the “On Garmin Connect IQ” buttons next to “Buy now” and the box with the watch faces at the bottom of every page link to CodeBear watch faces in the Garmin Connect IQ Store (apps.garmin.com). Loading this page sends nothing to Garmin. Only when you click such a link does your browser open Garmin's page; Garmin's privacy policy applies there.</p>" +
       "<h2 id=\"testmodus\">4. Test mode: no real data</h2>" +
       "<p>This shop is a student project in test mode. There is no real purchase, and no money is charged.</p>" +
       "<ul>" +
@@ -196,7 +195,7 @@
       "<h2>8. Your rights</h2>" +
       "<p>You have the right of access, rectification, erasure and restriction of processing, to data portability and to object, and the right to lodge a complaint with a data protection supervisory authority. To do so, write to us at the e-mail address in the imprint.</p>" +
       "<h2 id=\"impressum\">Imprint</h2>" +
-      "<p>Student project in the course “Design und Implementierung e-Shop” at the Technische Hochschule Augsburg. Not a commercial offer, no real sale.</p>" +
+      "<p>Student project at the Technische Hochschule Augsburg, course: Elektronische Handelssysteme (electronic commerce systems). Not a commercial offer, no real sale.</p>" +
       "<address>CodeBear (project name)<br>Technische Hochschule Augsburg<br>Contact: <a href=\"mailto:peeter.der@gmail.com\">peeter.der@gmail.com</a></address>",
 
     // ---------- nutzungsbedingungen.html ----------
