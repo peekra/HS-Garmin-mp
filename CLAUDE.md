@@ -5,7 +5,8 @@ die Freischaltung der Watch-Face **GasDefizit XMas** (Projekt `../Weinachten_Gas
 **Dodo Payments im Testmodus**. Wenn etwas hier nicht geregelt ist: den User fragen, nichts erfinden.
 
 Sprache: Kommunikation, diese Datei und die Webseite **Deutsch**; Code-Kommentare und Commits Englisch.
-Eigenes lokales Git (Branch `main`, kein Remote, kein Push). Veröffentlichen auf GitHub macht der User.
+Eigenes Git (Branch `main`, Remote `origin` = `github.com/peekra/HS-Garmin-mp`). **Push nur auf Anweisung des Users**
+(User, 29.11.2026).
 
 ## Ablauf
 
