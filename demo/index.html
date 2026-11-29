@@ -62,7 +62,7 @@
   </header>
 
   <main id="inhalt">
-    <!-- Hero: title and live meter next to the watch, scene band, price and buy -->
+    <!-- Hero: title and live meter next to the watch, scene band -->
     <section class="hero" aria-labelledby="titel">
       <div class="wrap">
         <div class="hero__text">
@@ -120,39 +120,6 @@
           <svg class="flight__arrow" viewBox="0 0 48 24"><path fill="currentColor" d="M2 10 H32 V14 H2 Z M30 3 L46 12 L30 21 Z"/></svg>
         </div>
       </div>
-
-      <!-- Price and buy, below the scene band -->
-      <div class="wrap wrap--buy">
-        <div class="price-card ice rise rise--5" id="kaufen" data-buy-box>
-          <div class="price-card__row">
-            <span class="price" data-i18n="price.amount">2,49 <small>€</small></span>
-            <span class="badge badge--accent">Demo</span>
-          </div>
-          <ul data-i18n="price.list">
-            <li>Einmal zahlen, alle Einstellungen frei</li>
-            <li>Lizenzschlüssel für 2 Aktivierungen</li>
-            <li>Die Watch-Face selbst ist gratis</li>
-          </ul>
-          <p class="testdata" data-i18n="price.testdata"><strong>Testmodus:</strong> Gib keinen echten Namen, keine echte Adresse und keine echte Karte ein. Testkarte: <code>4242 4242 4242 4242</code>, <code>06/32</code>, CVC <code>123</code>.</p>
-          <label class="consent">
-            <input type="checkbox" data-consent aria-describedby="consent-note-1">
-            <span data-i18n="consent">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Ich verwende nur Testdaten.</span>
-          </label>
-          <p class="buy-note" id="consent-note-1" data-consent-note aria-live="polite" hidden></p>
-          <div class="buy-row">
-            <a class="btn btn--xl" data-buy href="#kaufen">
-              Buy now
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn--xl btn--outline" data-store-link href="#" target="_blank" rel="noopener noreferrer" hidden>
-              <span data-i18n="store.cta">Auf Garmin Connect IQ</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-            </a>
-          </div>
-          <p class="buy-note" data-buy-note hidden></p>
-          <p class="fineprint" data-i18n="price.fineprint">Die Zahlung läuft über Dodo Payments im Testmodus. Danach zeigt dir die nächste Seite deinen Lizenzschlüssel. Kopiere ihn dort: Mit einer erfundenen E-Mail-Adresse kommt keine E-Mail an. Es gelten die <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a> und der <a href="datenschutz.html">Datenschutz</a>.</p>
-        </div>
-      </div>
     </section>
 
     <!-- Locked / unlocked -->
@@ -175,22 +142,55 @@
           </figure>
         </div>
 
-        <div class="ice table-wrap reveal">
-          <table>
-            <caption class="visually-hidden" data-i18n="cmp.caption">Was gesperrt und was freigeschaltet geht</caption>
-            <thead>
-              <tr><th scope="col" data-i18n="cmp.colFeature">Funktion</th><th scope="col" data-i18n="cmp.colLocked">Gesperrt</th><th scope="col" class="is-gold" data-i18n="cmp.colFree">Frei</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row" data-i18n="cmp.r1">Uhrzeit als Zählwerk mit Sekunden</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-              <tr><th scope="row" data-i18n="cmp.r2">VO2max im Adventskranz, Datum, Status-Icons</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-              <tr><th scope="row" data-i18n="cmp.r3">Lauf-km, Puls, Schritte, Kalorien</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-              <tr><th scope="row" data-i18n="cmp.r4">Jeden Tag um 6:00 eine neue Szene</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-              <tr><th scope="row" data-i18n="cmp.r5">5 Felder aus 8 Datenarten wählen</th><td><span class="no" role="img" aria-label="nein" data-i18n-attr="aria-label:no"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-              <tr><th scope="row" data-i18n="cmp.r6">Szene nach Tageszeit oder stündlich</th><td><span class="no" role="img" aria-label="nein" data-i18n-attr="aria-label:no"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-              <tr><th scope="row" data-i18n="cmp.r7">Jedes Element ein- oder ausblenden</th><td><span class="no" role="img" aria-label="nein" data-i18n-attr="aria-label:no"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
-            </tbody>
-          </table>
+        <!-- Comparison table and, next to it, price and buy -->
+        <div class="compare-buy">
+          <div class="ice table-wrap reveal">
+            <table>
+              <caption class="visually-hidden" data-i18n="cmp.caption">Was gesperrt und was freigeschaltet geht</caption>
+              <thead>
+                <tr><th scope="col" data-i18n="cmp.colFeature">Funktion</th><th scope="col" data-i18n="cmp.colLocked">Gesperrt</th><th scope="col" class="is-gold" data-i18n="cmp.colFree">Frei</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" data-i18n="cmp.r1">Uhrzeit als Zählwerk mit Sekunden</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+                <tr><th scope="row" data-i18n="cmp.r2">VO2max im Adventskranz, Datum, Status-Icons</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+                <tr><th scope="row" data-i18n="cmp.r3">Lauf-km, Puls, Schritte, Kalorien</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+                <tr><th scope="row" data-i18n="cmp.r4">Jeden Tag um 6:00 eine neue Szene</th><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+                <tr><th scope="row" data-i18n="cmp.r5">5 Felder aus 8 Datenarten wählen</th><td><span class="no" role="img" aria-label="nein" data-i18n-attr="aria-label:no"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+                <tr><th scope="row" data-i18n="cmp.r6">Szene nach Tageszeit oder stündlich</th><td><span class="no" role="img" aria-label="nein" data-i18n-attr="aria-label:no"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+                <tr><th scope="row" data-i18n="cmp.r7">Jedes Element ein- oder ausblenden</th><td><span class="no" role="img" aria-label="nein" data-i18n-attr="aria-label:no"></span></td><td><span class="yes" role="img" aria-label="ja" data-i18n-attr="aria-label:yes"></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="price-card ice reveal" id="kaufen" data-buy-box>
+            <div class="price-card__row">
+              <span class="price" data-i18n="price.amount">2,49 <small>€</small></span>
+              <span class="badge badge--accent">Demo</span>
+            </div>
+            <ul data-i18n="price.list">
+              <li>Einmal zahlen, alle Einstellungen frei</li>
+              <li>Lizenzschlüssel für 2 Aktivierungen</li>
+              <li>Die Watch-Face selbst ist gratis</li>
+            </ul>
+            <p class="testdata" data-i18n="price.testdata"><strong>Testmodus:</strong> Gib keinen echten Namen, keine echte Adresse und keine echte Karte ein. Testkarte: <code>4242 4242 4242 4242</code>, <code>06/32</code>, CVC <code>123</code>.</p>
+            <label class="consent">
+              <input type="checkbox" data-consent aria-describedby="consent-note-1">
+              <span data-i18n="consent">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen. Ich verwende nur Testdaten.</span>
+            </label>
+            <p class="buy-note" id="consent-note-1" data-consent-note aria-live="polite" hidden></p>
+            <div class="buy-row">
+              <a class="btn btn--xl" data-buy href="#kaufen">
+                Buy now
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--xl btn--outline" data-store-link href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <span data-i18n="store.cta">Auf Garmin Connect IQ</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <p class="buy-note" data-buy-note hidden></p>
+            <p class="fineprint" data-i18n="price.fineprint">Die Zahlung läuft über Dodo Payments im Testmodus. Danach zeigt dir die nächste Seite deinen Lizenzschlüssel. Kopiere ihn dort: Mit einer erfundenen E-Mail-Adresse kommt keine E-Mail an. Es gelten die <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a> und der <a href="datenschutz.html">Datenschutz</a>.</p>
+          </div>
         </div>
       </div>
     </section>

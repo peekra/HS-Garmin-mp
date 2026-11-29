@@ -499,8 +499,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
   gap: clamp(32px, 6vw, 72px);
   align-items: center;
 }
-.hero .wrap--flight, .hero .wrap--buy { display: block; }
-.wrap--buy .price-card { margin: clamp(24px, 4vw, 40px) auto 0; }
+.hero .wrap--flight { display: block; }
 .hero__text { min-width: 0; }
 
 h1, h2, h3 {
@@ -850,6 +849,9 @@ h2 .x { color: var(--accent-ink); }
 .compare .is-gold { color: var(--accent-ink); }
 
 .table-wrap { padding: 8px 14px; }
+/* Comparison table with the price card next to it (one column on small screens) */
+.compare-buy { display: grid; gap: 24px; align-items: start; }
+.compare-buy .price-card { margin-top: 0; width: 100%; }
 table { width: 100%; border-collapse: collapse; font-size: 15px; }
 th, td { padding: 14px 6px; text-align: left; }
 thead th {
@@ -1308,12 +1310,14 @@ td, thead th:not(:first-child) { width: 4.6rem; text-align: center; }
 
 @media (min-width: 1000px) {
   .nav a:not(.btn) { display: inline-flex; }
-  .hero .wrap:not(.wrap--flight):not(.wrap--buy) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
+  .hero .wrap:not(.wrap--flight) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
   .hero__watch { width: 100%; max-width: 440px; grid-row: 1; grid-column: 2; }
   .features { grid-template-columns: repeat(4, 1fr); }
   .steps { grid-template-columns: repeat(4, 1fr); }
   .compare { max-width: 860px; }
   .table-wrap { max-width: 860px; }
+  .compare-buy { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; }
+  .compare-buy .table-wrap { max-width: none; }
   .faces { grid-template-columns: repeat(3, 1fr); }
 }
 
