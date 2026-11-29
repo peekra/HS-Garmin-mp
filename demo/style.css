@@ -1308,6 +1308,17 @@ td, thead th:not(:first-child) { width: 4.6rem; text-align: center; }
   .faces { grid-template-columns: 1fr 1fr; }
 }
 
+/* Table and price card side by side from tablet width on */
+@media (min-width: 720px) {
+  .compare-buy { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px; }
+  .compare-buy .table-wrap { max-width: none; padding: 8px 14px; }
+  .compare-buy td, .compare-buy thead th:not(:first-child) { width: 5.5rem; }
+}
+
+@media (min-width: 1000px) {
+  .compare-buy { gap: 32px; }
+}
+
 @media (min-width: 1000px) {
   .nav a:not(.btn) { display: inline-flex; }
   .hero .wrap:not(.wrap--flight) { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
@@ -1316,8 +1327,6 @@ td, thead th:not(:first-child) { width: 4.6rem; text-align: center; }
   .steps { grid-template-columns: repeat(4, 1fr); }
   .compare { max-width: 860px; }
   .table-wrap { max-width: 860px; }
-  .compare-buy { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px; }
-  .compare-buy .table-wrap { max-width: none; }
   .faces { grid-template-columns: repeat(3, 1fr); }
 }
 
